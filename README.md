@@ -144,7 +144,7 @@ Phân loại mỗi ảnh sai theo **phần nào của tình huống bị sai**:
 | Nguyễn Mạnh Đức (nhóm trưởng, TV1) · 2A202603153 | Chạy notebook trên Colab, xử lý lỗi, demo bước chạy lại |
 | Chu Việt Hùng (TV2) · 2A202603203 | Kiểm quyền dữ liệu, `data_manifest.csv`, mục Dữ liệu |
 | Giang Nguyễn Xuân Bách (TV3) · 2A202603105 | Người kiểm A |
-| Ngọ Đức Trinh (TV4) · 2A202603088 | Người kiểm B |
+| Ngọ Đức Trinh (TV4) · 2A202603088 | Người kiểm B: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_B.csv`) |
 | Bùi Công Đạt (TV5) · 2A202603068 | Đọc tài liệu, phân xử bất đồng, phân tích lỗi, ghép báo cáo |
 
 **Bước demo:** Sửa `QUERIES` sang "ô trên bãi biển nắng" rồi chạy lại Ô 5 để thấy top-5 đổi sang ảnh nắng. Như vậy CLIP thực sự dùng điều kiện thời tiết trong câu mô tả.
