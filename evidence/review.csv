@@ -1,36 +1,39 @@
-﻿sample_id,coco_image_id,image_url,appears_in,verified,note
-coco-68093,68093,http://images.cocodataset.org/val2017/000000068093.jpg,baseline#5 proposed#1,false,có một người chưa ngồi lên xe
-coco-102411,102411,http://images.cocodataset.org/val2017/000000102411.jpg,baseline#8 proposed#2,true,
-coco-579902,579902,http://images.cocodataset.org/val2017/000000579902.jpg,proposed#3,false,chỉ có 1 người trên xe
-coco-446651,446651,http://images.cocodataset.org/val2017/000000446651.jpg,proposed#4,true,
-coco-192699,192699,http://images.cocodataset.org/val2017/000000192699.jpg,baseline#12 proposed#5,false,2 người 2 xe
-coco-534827,534827,http://images.cocodataset.org/val2017/000000534827.jpg,proposed#6,false,mỗi người 1 xe
-coco-461751,461751,http://images.cocodataset.org/val2017/000000461751.jpg,proposed#7,false,chỉ có 1 người
-coco-204186,204186,http://images.cocodataset.org/val2017/000000204186.jpg,baseline#13 proposed#8,false,2 người 2 xe
-coco-551794,551794,http://images.cocodataset.org/val2017/000000551794.jpg,proposed#9,false,chỉ có 1 người
-coco-299887,299887,http://images.cocodataset.org/val2017/000000299887.jpg,proposed#10,false,không phải trên đường
-coco-455716,455716,http://images.cocodataset.org/val2017/000000455716.jpg,proposed#11,false,không có người
-coco-73702,73702,http://images.cocodataset.org/val2017/000000073702.jpg,proposed#12,false,2 người đi bộ
-coco-143556,143556,http://images.cocodataset.org/val2017/000000143556.jpg,proposed#13,false,mỗi người 1 xe
-coco-152120,152120,http://images.cocodataset.org/val2017/000000152120.jpg,proposed#14,false,chỉ có 1 người
-coco-246963,246963,http://images.cocodataset.org/val2017/000000246963.jpg,proposed#15,false,mỗi người 1 xe
-coco-178982,178982,http://images.cocodataset.org/val2017/000000178982.jpg,baseline#11 proposed#16,false,mỗi người 1 xe
-coco-145620,145620,http://images.cocodataset.org/val2017/000000145620.jpg,proposed#17,false,chỉ có 1 người
-coco-499622,499622,http://images.cocodataset.org/val2017/000000499622.jpg,proposed#18,false,chỉ có 1 người
-coco-7816,7816,http://images.cocodataset.org/val2017/000000007816.jpg,proposed#19,false,chỉ có 1 người
-coco-291634,291634,http://images.cocodataset.org/val2017/000000291634.jpg,proposed#20,false,không có ai lái xe
-coco-8211,8211,http://images.cocodataset.org/val2017/000000008211.jpg,baseline#1,false,không có ai lái xe
-coco-11511,11511,http://images.cocodataset.org/val2017/000000011511.jpg,baseline#2,false,sai class
-coco-17207,17207,http://images.cocodataset.org/val2017/000000017207.jpg,baseline#3,false,chỉ có 1 người
-coco-38829,38829,http://images.cocodataset.org/val2017/000000038829.jpg,baseline#4,true,
-coco-69213,69213,http://images.cocodataset.org/val2017/000000069213.jpg,baseline#6,false,không có ai lái xe
-coco-78748,78748,http://images.cocodataset.org/val2017/000000078748.jpg,baseline#7,false,không có ai lái xe
-coco-142585,142585,http://images.cocodataset.org/val2017/000000142585.jpg,baseline#9,true,
-coco-158548,158548,http://images.cocodataset.org/val2017/000000158548.jpg,baseline#10,false,sai class
-coco-206487,206487,http://images.cocodataset.org/val2017/000000206487.jpg,baseline#14,true,
-coco-210394,210394,http://images.cocodataset.org/val2017/000000210394.jpg,baseline#15,true,
-coco-213605,213605,http://images.cocodataset.org/val2017/000000213605.jpg,baseline#16,false,sai class
-coco-214192,214192,http://images.cocodataset.org/val2017/000000214192.jpg,baseline#17,false,mỗi người 1 xe
-coco-226154,226154,http://images.cocodataset.org/val2017/000000226154.jpg,baseline#18,true,
-coco-227399,227399,http://images.cocodataset.org/val2017/000000227399.jpg,baseline#19,false,1 người 1 xe
-coco-255536,255536,http://images.cocodataset.org/val2017/000000255536.jpg,baseline#20,true,
+sample_id,coco_image_id,image_url,appears_in,verified,note
+coco-7088,7088,http://images.cocodataset.org/val2017/000000007088.jpg,baseline#1,true,
+coco-32861,32861,http://images.cocodataset.org/val2017/000000032861.jpg,baseline#2 proposed#7 clip_1_query#4 labels_then_clip#7,true,
+coco-45596,45596,http://images.cocodataset.org/val2017/000000045596.jpg,baseline#3,true,
+coco-151938,151938,http://images.cocodataset.org/val2017/000000151938.jpg,baseline#4,true,
+coco-177861,177861,http://images.cocodataset.org/val2017/000000177861.jpg,baseline#5 proposed#17 labels_then_clip#16,true,
+coco-181421,181421,http://images.cocodataset.org/val2017/000000181421.jpg,baseline#6,true,
+coco-210789,210789,http://images.cocodataset.org/val2017/000000210789.jpg,baseline#7 clip_1_query#18 labels_then_clip#19,true,
+coco-212573,212573,http://images.cocodataset.org/val2017/000000212573.jpg,baseline#8 proposed#12 clip_1_query#14 labels_then_clip#12,true,
+coco-250127,250127,http://images.cocodataset.org/val2017/000000250127.jpg,baseline#9 clip_1_query#16,true,
+coco-253742,253742,http://images.cocodataset.org/val2017/000000253742.jpg,baseline#10,false,Trời Không mưa; trời khô
+coco-267537,267537,http://images.cocodataset.org/val2017/000000267537.jpg,baseline#11,true,
+coco-275198,275198,http://images.cocodataset.org/val2017/000000275198.jpg,baseline#12,false,Trời Không mưa; trời khô
+coco-278848,278848,http://images.cocodataset.org/val2017/000000278848.jpg,baseline#13 proposed#18 labels_then_clip#17,true,
+coco-288042,288042,http://images.cocodataset.org/val2017/000000288042.jpg,baseline#14,false,"Phân xử TV5: Sai — không thấy dấu hiệu mưa (A: Sai, B: Đúng)"
+coco-313588,313588,http://images.cocodataset.org/val2017/000000313588.jpg,baseline#15,true,
+coco-320232,320232,http://images.cocodataset.org/val2017/000000320232.jpg,baseline#16,true,
+coco-333745,333745,http://images.cocodataset.org/val2017/000000333745.jpg,baseline#17,true,
+coco-402774,402774,http://images.cocodataset.org/val2017/000000402774.jpg,baseline#18 proposed#5 clip_1_query#5 labels_then_clip#5,true,
+coco-442306,442306,http://images.cocodataset.org/val2017/000000442306.jpg,baseline#19,false,Trời không mưa; trời khô
+coco-493772,493772,http://images.cocodataset.org/val2017/000000493772.jpg,baseline#20 proposed#1 clip_1_query#2 labels_then_clip#1,true,
+coco-230993,230993,http://images.cocodataset.org/val2017/000000230993.jpg,proposed#2 clip_1_query#8 labels_then_clip#2,true,
+coco-540466,540466,http://images.cocodataset.org/val2017/000000540466.jpg,proposed#3 clip_1_query#1 labels_then_clip#3,false,Trời không mưa; trời khô
+coco-575243,575243,http://images.cocodataset.org/val2017/000000575243.jpg,proposed#4 clip_1_query#3 labels_then_clip#4,true,
+coco-360960,360960,http://images.cocodataset.org/val2017/000000360960.jpg,proposed#6 clip_1_query#6 labels_then_clip#6,false,trời không mưa; trời khô
+coco-121417,121417,http://images.cocodataset.org/val2017/000000121417.jpg,proposed#8 clip_1_query#7 labels_then_clip#8,false,Trời Không mưa; trời khô
+coco-322610,322610,http://images.cocodataset.org/val2017/000000322610.jpg,proposed#9 labels_then_clip#9,false,Trời Không mưa; trời khô
+coco-161032,161032,http://images.cocodataset.org/val2017/000000161032.jpg,proposed#10 clip_1_query#13 labels_then_clip#10,false,Trời Không mưa; trời khô và ở trong nhà
+coco-557672,557672,http://images.cocodataset.org/val2017/000000557672.jpg,proposed#11 clip_1_query#12 labels_then_clip#11,false,Trời Không mưa; trời khô
+coco-540280,540280,http://images.cocodataset.org/val2017/000000540280.jpg,proposed#13 clip_1_query#10,false,Đây không phải ô che; trong nhà và không phải ô che
+coco-233771,233771,http://images.cocodataset.org/val2017/000000233771.jpg,proposed#14 clip_1_query#20 labels_then_clip#13,false,Trời Không mưa; trời khô
+coco-413689,413689,http://images.cocodataset.org/val2017/000000413689.jpg,proposed#15 labels_then_clip#14,false,Trời không mưa; trời khô
+coco-530854,530854,http://images.cocodataset.org/val2017/000000530854.jpg,proposed#16 labels_then_clip#15,true,
+coco-144706,144706,http://images.cocodataset.org/val2017/000000144706.jpg,proposed#19,false,Mưa nhưng không ai cầm ô; không ai cầm ô
+coco-537506,537506,http://images.cocodataset.org/val2017/000000537506.jpg,proposed#20 clip_1_query#19 labels_then_clip#18,true,
+coco-232563,232563,http://images.cocodataset.org/val2017/000000232563.jpg,clip_1_query#9,false,Trời không mưa; trời khô
+coco-81594,81594,http://images.cocodataset.org/val2017/000000081594.jpg,clip_1_query#11,false,Trời không mưa; trời khô
+coco-455157,455157,http://images.cocodataset.org/val2017/000000455157.jpg,clip_1_query#15 labels_then_clip#20,false,Trời Không mưa; trời khô
+coco-213033,213033,http://images.cocodataset.org/val2017/000000213033.jpg,clip_1_query#17,false,Trời không mưa; trời khô

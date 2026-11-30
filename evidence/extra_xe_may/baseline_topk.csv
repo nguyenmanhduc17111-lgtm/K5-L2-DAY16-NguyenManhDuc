@@ -1,0 +1,22 @@
+method,rank,sample_id,coco_image_id,matched_keyword,caption_example
+baseline,1,coco-8211,8211,true,"two men talking to each other on a street corner
+"
+baseline,2,coco-11511,11511,true,a sculpture of two women stting on a bench with their purses on the ground while people standing in a line behind them. 
+baseline,3,coco-17207,17207,true,a bus stuck in traffic on a busy highway.
+baseline,4,coco-38829,38829,true,a man riding a bicycle with a boy on the back of it.
+baseline,5,coco-68093,68093,true,"a  pair of people sitting on a motorcycle, in the grass."
+baseline,6,coco-69213,69213,true,two men wearing suits and hats are walking together.
+baseline,7,coco-78748,78748,true,a group of motorcycles on display for a crowd.
+baseline,8,coco-102411,102411,true,two people riding a motorcycle to the beach.
+baseline,9,coco-142585,142585,true,a couple of vehicles are side by side. 
+baseline,10,coco-158548,158548,true,outdoor show with sheep prominent on grass field.
+baseline,11,coco-178982,178982,true,a view of a sign that leads to brooklyn and queens.
+baseline,12,coco-192699,192699,true,two people stand near a bike wearing helmets.
+baseline,13,coco-204186,204186,true,racers riding four wheelers while a crowd watches.
+baseline,14,coco-206487,206487,true,a man riding a motorcycle with a woman on back of it.
+baseline,15,coco-210394,210394,true,a city passenger bus stopping to take on passengers.
+baseline,16,coco-213605,213605,true,a bus parked next to a white building with red trimming. 
+baseline,17,coco-214192,214192,true,two motocross racers in the middle of a race
+baseline,18,coco-226154,226154,true,a green and white bus on street next to dirt area.
+baseline,19,coco-227399,227399,true,a transporting cart parked in a street while passengers board.
+baseline,20,coco-255536,255536,true,a row of various types of chairs and umbrella with a bridge in the background.

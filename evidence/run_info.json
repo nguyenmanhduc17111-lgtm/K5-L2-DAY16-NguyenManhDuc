@@ -1,0 +1,24 @@
+{
+  "n_person_umbrella": 146,
+  "n_keyword": 25,
+  "K": 20,
+  "queries": [
+    "a photo of a person holding an umbrella in the rain",
+    "people walking with umbrellas on a rainy street",
+    "a person under an umbrella while it is raining, wet road",
+    "a rainy day photo of someone holding an open umbrella"
+  ],
+  "keywords": [
+    "rain",
+    "raining",
+    "rainy",
+    "rainstorm",
+    "drizzle",
+    "downpour",
+    "storm",
+    "wet"
+  ],
+  "model": "ViT-B-32/laion2b_s34b_b79k",
+  "torch": "2.14.1+cu130",
+  "open_clip": "2.24.0"
+}
