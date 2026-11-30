@@ -13,6 +13,7 @@
 | `evidence/bonus.csv` | Minh chứng thử thách bổ sung |
 | `data_manifest.csv` | Nguồn, link và giấy phép từng ảnh |
 | `evidence/extra_xe_may/` | Thử nghiệm phụ "xe máy có 2 người ngồi" (tham khảo, xem cuối mục Phân tích lỗi) |
+| `evidence/extra_xe_may/kaggle_xe_may.ipynb` | Notebook Kaggle của ca xe máy, đã chạy và có sẵn output |
 
 > Số đếm và phiên bản thư viện lấy từ `evidence/run_info.json`; bảng kết quả do `python scripts/build_evidence.py finalize` in ra.
 
@@ -61,7 +62,7 @@ Nhãn COCO có `umbrella` nhưng không có thông tin thời tiết. Ô che n�
 
 ### Cài đặt và chạy lại
 
-- **Môi trường:** Kaggle GPU (hoặc Colab), `open_clip_torch==2.24.0`. Đã chạy trên Colab với torch 2.14.1+cu130, open_clip_torch 2.24.0.
+- **Môi trường:** Kaggle Notebook, GPU, `open_clip_torch==2.24.0`. Nhóm đã chạy trên Kaggle với torch 2.14.1+cu130, open_clip_torch 2.24.0 (ghi trong `evidence/run_info.json`). Notebook cũng chạy được trên Colab.
 - **Chạy lại:**
   1. Kaggle → *Add Input* "coco-2017-dataset" (awsaf49), bật GPU và Internet, rồi chạy `notebooks/kaggle_o_duoi_mua.ipynb` từ Ô 1 đến Ô 7.
   2. Tải `evidence_o_duoi_mua.zip` và giải nén vào `evidence/`.
@@ -130,7 +131,8 @@ Phân loại mỗi ảnh sai theo **phần nào của tình huống bị sai**:
 
 - **Người đi xe đạp ban đêm:** Bỏ ca này. Trong 122 ảnh có `person`+`bicycle`, chỉ 4 ảnh có caption nhắc tới ban đêm, và CLIP chỉ tìm được khoảng 1/20 ảnh đúng. Ca quá hiếm nên không so sánh được hai cách. Kết quả còn trong lịch sử git (commit `c87634d`).
 - **Xe máy có 2 người ngồi** (`evidence/extra_xe_may/`):
-  - Cùng kho, cùng K=20. Đối chứng: nhãn `person`+`motorcycle` cộng từ khóa "two people/couple/passenger…". CLIP dùng 1 câu.
+  - Cùng kho, cùng K=20. Đối chứng: nhãn `person`+`motorcycle` cộng từ khóa "two people/couple/passenger…". CLIP dùng 1 câu: "a photo of two people riding together on one motorcycle".
+  - Chạy trên **Kaggle** (GPU, dataset awsaf49/coco-2017-dataset), torch 2.11.0+cu130, open_clip_torch 2.24.0. Notebook kèm output nằm ở `evidence/extra_xe_may/kaggle_xe_may.ipynb`. Kho có 128 ảnh `person`+`motorcycle`, 36 ảnh có caption chứa từ khóa.
   - Kết quả: đối chứng **7/20 (35%)**, CLIP **2/20 (10%)**.
   - Lỗi chính của CLIP là **đếm sai**: 7 ảnh chỉ có 1 người, 5 ảnh mỗi người một xe. CLIP còn ưu tiên xe máy lớn ở tiền cảnh, trong khi đối chứng bắt được xe chở 2 người nhỏ ở hậu cảnh nhờ nhãn COCO.
   - Từ khóa của đối chứng cũng khớp nhầm: "passengers" khớp với ảnh xe buýt, "a couple of vehicles" khớp với ảnh xe cộ.
@@ -141,7 +143,7 @@ Phân loại mỗi ảnh sai theo **phần nào của tình huống bị sai**:
 
 | Thành viên | Việc đã làm |
 | --- | --- |
-| Nguyễn Mạnh Đức (nhóm trưởng, TV1) · 2A202603153 | Chạy notebook trên Colab, xử lý lỗi, demo bước chạy lại |
+| Nguyễn Mạnh Đức (nhóm trưởng, TV1) · 2A202603153 | Chạy notebook trên Kaggle (ca chính và ca phụ xe máy), xử lý lỗi, demo bước chạy lại |
 | Chu Việt Hùng (TV2) · 2A202603203 | Kiểm quyền dữ liệu, `data_manifest.csv`, mục Dữ liệu |
 | Giang Nguyễn Xuân Bách (TV3) · 2A202603105 | Người kiểm A: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_A.csv`); cùng Ngọ Đức Trinh kiểm 35 ảnh ca phụ xe máy 2 người (`evidence/extra_xe_may/review.csv`) |
 | Ngọ Đức Trinh (TV4) · 2A202603088 | Người kiểm B: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_B.csv`); cùng Giang Nguyễn Xuân Bách kiểm 35 ảnh ca phụ xe máy 2 người (`evidence/extra_xe_may/review.csv`) |
