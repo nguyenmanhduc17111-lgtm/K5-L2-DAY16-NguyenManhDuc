@@ -62,7 +62,7 @@ Nhãn COCO có `umbrella` nhưng không có thông tin thời tiết. Ô che n�
 
 ### Cài đặt và chạy lại
 
-- **Môi trường:** Kaggle Notebook, GPU, `open_clip_torch==2.24.0`. Nhóm đã chạy trên Kaggle với torch 2.14.1+cu130, open_clip_torch 2.24.0 (ghi trong `evidence/run_info.json`). Notebook cũng chạy được trên Colab.
+- **Môi trường:** Notebook chạy được trên Kaggle hoặc Colab, có GPU, `open_clip_torch==2.24.0`. Ca chính (ô dưới mưa) đã chạy trên **Google Colab**, GPU, torch 2.14.1+cu130, open_clip_torch 2.24.0 (ghi trong `evidence/run_info.json`). Ca phụ xe máy chạy trên **Kaggle** (xem cuối mục Phân tích lỗi).
 - **Chạy lại:**
   1. Kaggle → *Add Input* "coco-2017-dataset" (awsaf49), bật GPU và Internet, rồi chạy `notebooks/kaggle_o_duoi_mua.ipynb` từ Ô 1 đến Ô 7.
   2. Tải `evidence_o_duoi_mua.zip` và giải nén vào `evidence/`.
@@ -143,7 +143,7 @@ Phân loại mỗi ảnh sai theo **phần nào của tình huống bị sai**:
 
 | Thành viên | Việc đã làm |
 | --- | --- |
-| Nguyễn Mạnh Đức (nhóm trưởng, TV1) · 2A202603153 | Chạy notebook trên Kaggle (ca chính và ca phụ xe máy), xử lý lỗi, demo bước chạy lại |
+| Nguyễn Mạnh Đức (nhóm trưởng, TV1) · 2A202603153 | Chạy notebook ca chính trên Colab và ca phụ xe máy trên Kaggle, xử lý lỗi, demo bước chạy lại |
 | Chu Việt Hùng (TV2) · 2A202603203 | Kiểm quyền dữ liệu, `data_manifest.csv`, mục Dữ liệu |
 | Giang Nguyễn Xuân Bách (TV3) · 2A202603105 | Người kiểm A: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_A.csv`); cùng Ngọ Đức Trinh kiểm 35 ảnh ca phụ xe máy 2 người (`evidence/extra_xe_may/review.csv`) |
 | Ngọ Đức Trinh (TV4) · 2A202603088 | Người kiểm B: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_B.csv`); cùng Giang Nguyễn Xuân Bách kiểm 35 ảnh ca phụ xe máy 2 người (`evidence/extra_xe_may/review.csv`) |
