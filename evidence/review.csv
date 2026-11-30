@@ -1,36 +1,36 @@
-sample_id,coco_image_id,image_url,appears_in,verified,note
-coco-8211,8211,http://images.cocodataset.org/val2017/000000008211.jpg,baseline#1,,
-coco-11511,11511,http://images.cocodataset.org/val2017/000000011511.jpg,baseline#2,,
-coco-17207,17207,http://images.cocodataset.org/val2017/000000017207.jpg,baseline#3,,
-coco-38829,38829,http://images.cocodataset.org/val2017/000000038829.jpg,baseline#4,,
-coco-68093,68093,http://images.cocodataset.org/val2017/000000068093.jpg,baseline#5 proposed#1,,
-coco-69213,69213,http://images.cocodataset.org/val2017/000000069213.jpg,baseline#6,,
-coco-78748,78748,http://images.cocodataset.org/val2017/000000078748.jpg,baseline#7,,
-coco-102411,102411,http://images.cocodataset.org/val2017/000000102411.jpg,baseline#8 proposed#2,,
-coco-142585,142585,http://images.cocodataset.org/val2017/000000142585.jpg,baseline#9,,
-coco-158548,158548,http://images.cocodataset.org/val2017/000000158548.jpg,baseline#10,,
-coco-178982,178982,http://images.cocodataset.org/val2017/000000178982.jpg,baseline#11 proposed#16,,
-coco-192699,192699,http://images.cocodataset.org/val2017/000000192699.jpg,baseline#12 proposed#5,,
-coco-204186,204186,http://images.cocodataset.org/val2017/000000204186.jpg,baseline#13 proposed#8,,
-coco-206487,206487,http://images.cocodataset.org/val2017/000000206487.jpg,baseline#14,,
-coco-210394,210394,http://images.cocodataset.org/val2017/000000210394.jpg,baseline#15,,
-coco-213605,213605,http://images.cocodataset.org/val2017/000000213605.jpg,baseline#16,,
-coco-214192,214192,http://images.cocodataset.org/val2017/000000214192.jpg,baseline#17,,
-coco-226154,226154,http://images.cocodataset.org/val2017/000000226154.jpg,baseline#18,,
-coco-227399,227399,http://images.cocodataset.org/val2017/000000227399.jpg,baseline#19,,
-coco-255536,255536,http://images.cocodataset.org/val2017/000000255536.jpg,baseline#20,,
-coco-579902,579902,http://images.cocodataset.org/val2017/000000579902.jpg,proposed#3,,
-coco-446651,446651,http://images.cocodataset.org/val2017/000000446651.jpg,proposed#4,,
-coco-534827,534827,http://images.cocodataset.org/val2017/000000534827.jpg,proposed#6,,
-coco-461751,461751,http://images.cocodataset.org/val2017/000000461751.jpg,proposed#7,,
-coco-551794,551794,http://images.cocodataset.org/val2017/000000551794.jpg,proposed#9,,
-coco-299887,299887,http://images.cocodataset.org/val2017/000000299887.jpg,proposed#10,,
-coco-455716,455716,http://images.cocodataset.org/val2017/000000455716.jpg,proposed#11,,
-coco-73702,73702,http://images.cocodataset.org/val2017/000000073702.jpg,proposed#12,,
-coco-143556,143556,http://images.cocodataset.org/val2017/000000143556.jpg,proposed#13,,
-coco-152120,152120,http://images.cocodataset.org/val2017/000000152120.jpg,proposed#14,,
-coco-246963,246963,http://images.cocodataset.org/val2017/000000246963.jpg,proposed#15,,
-coco-145620,145620,http://images.cocodataset.org/val2017/000000145620.jpg,proposed#17,,
-coco-499622,499622,http://images.cocodataset.org/val2017/000000499622.jpg,proposed#18,,
-coco-7816,7816,http://images.cocodataset.org/val2017/000000007816.jpg,proposed#19,,
-coco-291634,291634,http://images.cocodataset.org/val2017/000000291634.jpg,proposed#20,,
+﻿sample_id,coco_image_id,image_url,appears_in,verified,note
+coco-68093,68093,http://images.cocodataset.org/val2017/000000068093.jpg,baseline#5 proposed#1,false,có một người chưa ngồi lên xe
+coco-102411,102411,http://images.cocodataset.org/val2017/000000102411.jpg,baseline#8 proposed#2,true,
+coco-579902,579902,http://images.cocodataset.org/val2017/000000579902.jpg,proposed#3,false,chỉ có 1 người trên xe
+coco-446651,446651,http://images.cocodataset.org/val2017/000000446651.jpg,proposed#4,true,
+coco-192699,192699,http://images.cocodataset.org/val2017/000000192699.jpg,baseline#12 proposed#5,false,2 người 2 xe
+coco-534827,534827,http://images.cocodataset.org/val2017/000000534827.jpg,proposed#6,false,mỗi người 1 xe
+coco-461751,461751,http://images.cocodataset.org/val2017/000000461751.jpg,proposed#7,false,chỉ có 1 người
+coco-204186,204186,http://images.cocodataset.org/val2017/000000204186.jpg,baseline#13 proposed#8,false,2 người 2 xe
+coco-551794,551794,http://images.cocodataset.org/val2017/000000551794.jpg,proposed#9,false,chỉ có 1 người
+coco-299887,299887,http://images.cocodataset.org/val2017/000000299887.jpg,proposed#10,false,không phải trên đường
+coco-455716,455716,http://images.cocodataset.org/val2017/000000455716.jpg,proposed#11,false,không có người
+coco-73702,73702,http://images.cocodataset.org/val2017/000000073702.jpg,proposed#12,false,2 người đi bộ
+coco-143556,143556,http://images.cocodataset.org/val2017/000000143556.jpg,proposed#13,false,mỗi người 1 xe
+coco-152120,152120,http://images.cocodataset.org/val2017/000000152120.jpg,proposed#14,false,chỉ có 1 người
+coco-246963,246963,http://images.cocodataset.org/val2017/000000246963.jpg,proposed#15,false,mỗi người 1 xe
+coco-178982,178982,http://images.cocodataset.org/val2017/000000178982.jpg,baseline#11 proposed#16,false,mỗi người 1 xe
+coco-145620,145620,http://images.cocodataset.org/val2017/000000145620.jpg,proposed#17,false,chỉ có 1 người
+coco-499622,499622,http://images.cocodataset.org/val2017/000000499622.jpg,proposed#18,false,chỉ có 1 người
+coco-7816,7816,http://images.cocodataset.org/val2017/000000007816.jpg,proposed#19,false,chỉ có 1 người
+coco-291634,291634,http://images.cocodataset.org/val2017/000000291634.jpg,proposed#20,false,không có ai lái xe
+coco-8211,8211,http://images.cocodataset.org/val2017/000000008211.jpg,baseline#1,false,không có ai lái xe
+coco-11511,11511,http://images.cocodataset.org/val2017/000000011511.jpg,baseline#2,false,sai class
+coco-17207,17207,http://images.cocodataset.org/val2017/000000017207.jpg,baseline#3,false,chỉ có 1 người
+coco-38829,38829,http://images.cocodataset.org/val2017/000000038829.jpg,baseline#4,true,
+coco-69213,69213,http://images.cocodataset.org/val2017/000000069213.jpg,baseline#6,false,không có ai lái xe
+coco-78748,78748,http://images.cocodataset.org/val2017/000000078748.jpg,baseline#7,false,không có ai lái xe
+coco-142585,142585,http://images.cocodataset.org/val2017/000000142585.jpg,baseline#9,true,
+coco-158548,158548,http://images.cocodataset.org/val2017/000000158548.jpg,baseline#10,false,sai class
+coco-206487,206487,http://images.cocodataset.org/val2017/000000206487.jpg,baseline#14,true,
+coco-210394,210394,http://images.cocodataset.org/val2017/000000210394.jpg,baseline#15,true,
+coco-213605,213605,http://images.cocodataset.org/val2017/000000213605.jpg,baseline#16,false,sai class
+coco-214192,214192,http://images.cocodataset.org/val2017/000000214192.jpg,baseline#17,false,mỗi người 1 xe
+coco-226154,226154,http://images.cocodataset.org/val2017/000000226154.jpg,baseline#18,true,
+coco-227399,227399,http://images.cocodataset.org/val2017/000000227399.jpg,baseline#19,false,1 người 1 xe
+coco-255536,255536,http://images.cocodataset.org/val2017/000000255536.jpg,baseline#20,true,
