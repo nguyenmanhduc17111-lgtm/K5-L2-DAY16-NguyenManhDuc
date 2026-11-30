@@ -49,7 +49,7 @@ Nhãn COCO có `umbrella` nhưng không có thông tin thời tiết. Ô che n�
 - **Quyền:** Annotation COCO theo CC BY 4.0. Ảnh lấy từ Flickr, mỗi ảnh mang giấy phép riêng (các loại Creative Commons, "No known copyright restrictions" hoặc "United States Government Work"), và phải tuân theo điều khoản Flickr. `data_manifest.csv` ghi giấy phép của từng ảnh đã dùng, lấy từ `instances_val2017.json`.
   - Mục đích dùng: bài lab, phi thương mại.
   - Repo **không chứa ảnh** (`data/` nằm trong `.gitignore`), chỉ dẫn link `coco_url`, nên `share_allowed=no`.
-  - Người kiểm quyền: Ngọ Đức Trinh, ngày 2026-11-30. Cả 38 ảnh đã dùng đều có giấy phép Creative Commons: 13 BY-NC-SA, 11 BY-NC-ND, 5 BY-NC, 4 BY, 3 BY-ND, 2 BY-SA. Tất cả cho phép dùng phi thương mại kèm ghi công, nên `rights_status=allowed`. Giấy phép từng ảnh lấy từ `instances_val2017.json` và lưu trong `evidence/image_licenses.json`. Repo không chỉnh sửa hay phân phối lại ảnh, nên các giấy phép ND (không cho tạo bản phái sinh) không bị vi phạm.
+  - Người kiểm quyền: Chu Việt Hùng, ngày 2026-11-30. Cả 38 ảnh đã dùng đều có giấy phép Creative Commons: 13 BY-NC-SA, 11 BY-NC-ND, 5 BY-NC, 4 BY, 3 BY-ND, 2 BY-SA. Tất cả cho phép dùng phi thương mại kèm ghi công, nên `rights_status=allowed`. Giấy phép từng ảnh lấy từ `instances_val2017.json` và lưu trong `evidence/image_licenses.json`. Repo không chỉnh sửa hay phân phối lại ảnh, nên các giấy phép ND (không cho tạo bản phái sinh) không bị vi phạm.
 - **Mô hình:** Mã open_clip theo giấy phép MIT. Trọng số `laion2b_s34b_b79k` theo giấy phép MIT (model card của LAION). Nhóm không chỉnh sửa hay phân phối lại trọng số.
 - **Chia tập:** Không huấn luyện, nên cả 5.000 ảnh là `pool`, chốt trước khi tìm. Các cách chạy trên cùng kho với cùng K.
 - **Số đếm (từ `run_info.json`):** 146 ảnh có cả `person` và `umbrella`, trong đó 25 ảnh có caption chứa từ khóa mưa. Số ảnh khác nhau phải kiểm: 38 (gộp 4 danh sách, bỏ ảnh trùng; riêng đối chứng và đề xuất là 34 ảnh).
@@ -141,11 +141,11 @@ Phân loại mỗi ảnh sai theo **phần nào của tình huống bị sai**:
 
 | Thành viên | Việc đã làm |
 | --- | --- |
-| Nguyễn Mạnh Đức (nhóm trưởng, TV1) | Chạy notebook trên Colab, xử lý lỗi, demo bước chạy lại |
-| Ngọ Đức Trinh (TV2) | Kiểm quyền dữ liệu, `data_manifest.csv`, mục Dữ liệu |
-| Giang Nguyễn Xuân Bách (TV3) | Người kiểm A |
-| Nguyễn Việt Hùng (TV4) | Người kiểm B |
-| Bùi Công Đạt (TV5) | Đọc tài liệu, phân xử bất đồng, phân tích lỗi, ghép báo cáo |
+| Nguyễn Mạnh Đức (nhóm trưởng, TV1) · 2A202603153 | Chạy notebook trên Colab, xử lý lỗi, demo bước chạy lại |
+| Chu Việt Hùng (TV2) · 2A202603203 | Kiểm quyền dữ liệu, `data_manifest.csv`, mục Dữ liệu |
+| Giang Nguyễn Xuân Bách (TV3) · 2A202603105 | Người kiểm A |
+| Ngọ Đức Trinh (TV4) · 2A202603088 | Người kiểm B |
+| Bùi Công Đạt (TV5) · 2A202603068 | Đọc tài liệu, phân xử bất đồng, phân tích lỗi, ghép báo cáo |
 
 **Bước demo:** Sửa `QUERIES` sang "ô trên bãi biển nắng" rồi chạy lại Ô 5 để thấy top-5 đổi sang ảnh nắng. Như vậy CLIP thực sự dùng điều kiện thời tiết trong câu mô tả.
 
