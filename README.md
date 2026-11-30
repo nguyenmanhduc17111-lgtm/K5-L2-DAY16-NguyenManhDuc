@@ -134,7 +134,7 @@ Phân loại mỗi ảnh sai theo **phần nào của tình huống bị sai**:
   - Kết quả: đối chứng **7/20 (35%)**, CLIP **2/20 (10%)**.
   - Lỗi chính của CLIP là **đếm sai**: 7 ảnh chỉ có 1 người, 5 ảnh mỗi người một xe. CLIP còn ưu tiên xe máy lớn ở tiền cảnh, trong khi đối chứng bắt được xe chở 2 người nhỏ ở hậu cảnh nhờ nhãn COCO.
   - Từ khóa của đối chứng cũng khớp nhầm: "passengers" khớp với ảnh xe buýt, "a couple of vehicles" khớp với ảnh xe cộ.
-  - *Giới hạn:* ca này chỉ có 1 người kiểm, và trang kiểm **không mù** (hiện phương pháp, thứ hạng và caption). Vì vậy chỉ dùng làm tham khảo, không thay cho kết quả chính.
+  - *Giới hạn:* ca này chỉ có **một lượt kiểm chung** (Bách và Trinh cùng xem, không chấm độc lập nên không đo được độ đồng thuận), và trang kiểm **không mù** (hiện phương pháp, thứ hạng và caption). Vì vậy chỉ dùng làm tham khảo, không thay cho kết quả chính.
 - **Nhận xét chung:** Cả ba ca cho cùng một quy luật. CLIP nhận ra *vật thể* (xe đạp, xe máy, ô) nhưng yếu ở *điều kiện cảnh* (đêm, mưa) và *số lượng hay quan hệ* (2 người trên **một** xe). Hướng sửa chung là dùng quy tắc không gian trên box COCO trước khi xếp hạng bằng CLIP, ví dụ "box ô nằm trên đầu người" hoặc "≥2 box người chồng lên một box xe máy". Đây chính là bước 3 ở trên.
 
 ### Demo và đóng góp
@@ -143,8 +143,8 @@ Phân loại mỗi ảnh sai theo **phần nào của tình huống bị sai**:
 | --- | --- |
 | Nguyễn Mạnh Đức (nhóm trưởng, TV1) · 2A202603153 | Chạy notebook trên Colab, xử lý lỗi, demo bước chạy lại |
 | Chu Việt Hùng (TV2) · 2A202603203 | Kiểm quyền dữ liệu, `data_manifest.csv`, mục Dữ liệu |
-| Giang Nguyễn Xuân Bách (TV3) · 2A202603105 | Người kiểm A |
-| Ngọ Đức Trinh (TV4) · 2A202603088 | Người kiểm B: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_B.csv`) |
+| Giang Nguyễn Xuân Bách (TV3) · 2A202603105 | Người kiểm A: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_A.csv`); cùng Ngọ Đức Trinh kiểm 35 ảnh ca phụ xe máy 2 người (`evidence/extra_xe_may/review.csv`) |
+| Ngọ Đức Trinh (TV4) · 2A202603088 | Người kiểm B: chấm độc lập 38 ảnh ô dưới mưa trên trang kiểm mù (`evidence/review_B.csv`); cùng Giang Nguyễn Xuân Bách kiểm 35 ảnh ca phụ xe máy 2 người (`evidence/extra_xe_may/review.csv`) |
 | Bùi Công Đạt (TV5) · 2A202603068 | Đọc tài liệu, phân xử bất đồng, phân tích lỗi, ghép báo cáo |
 
 **Bước demo:** Sửa `QUERIES` sang "ô trên bãi biển nắng" rồi chạy lại Ô 5 để thấy top-5 đổi sang ảnh nắng. Như vậy CLIP thực sự dùng điều kiện thời tiết trong câu mô tả.
