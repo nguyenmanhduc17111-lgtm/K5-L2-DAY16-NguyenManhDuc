@@ -1,0 +1,22 @@
+method,rank,sample_id,coco_image_id,matched_keyword,caption_example
+baseline,1,coco-119516,119516,true,a beautiful woman standing on the side of a rad next to a street.
+baseline,2,coco-157756,157756,true,a clock tower by street next to cars at night.
+baseline,3,coco-167486,167486,true,a man on a bicycle watching someone on stage
+baseline,4,coco-306136,306136,true,a bus stopped in front of a building with the apple logo on it.
+baseline,5,coco-5001,5001,false,a group of people cutting a ribbon on a street.
+baseline,6,coco-8211,8211,false,"two men talking to each other on a street corner
+"
+baseline,7,coco-11149,11149,false,a man standing next to a bikes and a motorcycle.
+baseline,8,coco-11197,11197,false,a man prepares to cross the street at a crosswalk
+baseline,9,coco-13177,13177,false,a man is working on a hub cap on the ground
+baseline,10,coco-15597,15597,false,shirtless skateboarder going down a ramp on clear day 
+baseline,11,coco-38829,38829,false,a man riding a bicycle with a boy on the back of it.
+baseline,12,coco-40083,40083,false,a couple of people sitting under an umbrella.
+baseline,13,coco-45596,45596,false,a view a large metal structure near the side of a building
+baseline,14,coco-50145,50145,false,a shirtless man walking a bike down a rural street.
+baseline,15,coco-55022,55022,false,a bunch of different bikes on a wooden floor.
+baseline,16,coco-59635,59635,false,woman in wet suit considers waves near forested coastline.
+baseline,17,coco-65288,65288,false,a yellow and green object with a brown bird perched on top of it.
+baseline,18,coco-65350,65350,false,kids are skateboarding at a skate park and one them has fallen down.
+baseline,19,coco-67616,67616,false,a restaurant with patrons in the outdoor eating area.
+baseline,20,coco-72852,72852,false,a dilapidated bicycle frame underneath a pedestrian zone sign.
