@@ -28,7 +28,7 @@ INSTANCES = ROOT / "data" / "coco" / "annotations" / "instances_val2017.json"
 
 
 def read(p):
-    with open(p, encoding="utf-8") as f:
+    with open(p, encoding="utf-8-sig") as f:  # -sig: đọc được cả CSV có BOM (Excel, review.html)
         return list(csv.DictReader(f))
 
 
